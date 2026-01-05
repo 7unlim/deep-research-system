@@ -1,0 +1,11 @@
+dotenv
+requests
+os
+crewai
+ipykernel
+networkx
+matplotlib
+pygraphviz
+langchain
+langgraph
+langchain_community
